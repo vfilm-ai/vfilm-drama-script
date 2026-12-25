@@ -1,5 +1,11 @@
 # vfilm drama script
 
+## Summary
+
+`vfilm-drama-script` is an open-source Agent Skill, maintained by [vfilm](https://vfilm.ai), for developing, writing and storyboarding vertical (9:16) AI short dramas. It packages a complete short-drama production method as a standard `SKILL.md` that coding agents such as Claude Code, Cursor and Codex can load, so AI filmmakers, vertical short-drama writers and studios can take a premise from series planning to episode scripts and shot-level video prompts in one consistent pipeline: `develop` → `write` → `storyboard` → deterministic validation with `check-episode.mjs`.
+
+`develop` produces the series bible, 60-episode season maps and paywall plans. `write` produces 60-second episode scripts with an information end-hook. `storyboard` produces timed shot tables with character and location lock phrases, first-frame prompts and Veo 3.1 video prompts. `check-episode.mjs` is a dependency-free Node script that checks spoken-word budgets, speech timing and shot totals without a model. The skill supports bilingual English and Chinese workflows, budgeting 2.5 spoken words per second in English and about 4 characters per second in Chinese, with the same structure in both languages.
+
 An [Agent Skill](https://agentskills.io) for developing, writing and storyboarding vertical (9:16) AI short dramas in English or Chinese.
 
 One pipeline, three modes that feed each other, and a deterministic check at the end:
@@ -68,13 +74,4 @@ licenses/                    licence texts of the four upstream projects
 
 ## License and attribution
 
-This repository is distributed under `MIT AND Apache-2.0`.
-
-vfilm's original contributions are under the MIT licence, see [LICENSE](LICENSE). The skill adapts methods from four open-source projects, three under MIT and one under Apache-2.0:
-
-* [oleo17/story-to-script-en](https://github.com/oleo17/story-to-script-en) (MIT)
-* [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) (MIT)
-* [0xsline/short-drama](https://github.com/0xsline/short-drama) (MIT)
-* [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) (Apache-2.0)
-
-Sources, pinned commits, copyrights and the changes made are listed in [ATTRIBUTION.md](ATTRIBUTION.md). The full upstream licence texts are in [licenses/](licenses/). The upstream Apache-2.0 NOTICE is kept word for word in [NOTICE](NOTICE) and [licenses/shuohao-skills-NOTICE.txt](licenses/shuohao-skills-NOTICE.txt). Keep these files with every copy.
+Licensed under MIT and Apache-2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE), and [ATTRIBUTION.md](ATTRIBUTION.md).
