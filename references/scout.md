@@ -157,7 +157,8 @@ Weights are defaults.
 CARD P-_
 Logline:        [undervalued lead] loses [concrete thing] through [visible injustice], holds [leverage the audience knows about],
                 must [active goal] before [deadline], or [irreversible cost]; the main obstacle is [someone they are tied to].
-Engine / Option: A | B | C | D | E          Audience: ... (or Unknown)
+Engine / Option: A-N | Custom               Audience: ... (or Unknown)
+                (a Custom card must state its loop in one sentence)
 Data basis:     brief line and evidence label (supports the trope, not this plot)
 Silent 3 s:     the first frame, described without dialogue
 Still a story after the secret is out? why
@@ -176,8 +177,25 @@ Data basis: the hidden-identity label exists at scale (B); demand for this plot 
 
 ## Stage 2: options
 
-Five story engines, not five titles. Show the comparison and the matching presets, then let the creator pick one main engine and at
-most one secondary. "Not picked yet" means no pilot.
+Story engines, not titles: 14 presets (A-N) plus Custom/Hybrid. Do not hand the creator 14 full write-ups. Do this:
+
+Before shortlisting, read three frame fields from the creator's notes or the scout record: **platform**, **live action or AI**, and
+**wall mode** (IAP, IAA or hybrid). Mark any missing field `Unknown`; do not guess it.
+
+1. **Shortlist the 3-5 best-fit engines** for this premise. Judge fit by the premise's loss, leverage and obstacle, those three frame
+   fields and what AI video can shoot. If the premise card already names an engine, include it, unless
+   it is Custom and neither the creator nor the card supplied a concrete loop; then Custom stays a catalog choice and you say why
+   it was not compared. Compare Custom in detail only when the creator or the card has supplied a concrete loop.
+2. **Compare only the shortlist** in detail, and give every shortlisted engine: why it fits, its hook for this premise, its
+   **hardest shot and the shootable substitute**, and what would disprove it. Recommend one.
+3. **Show the whole catalog** below it, one line per engine (id, name, promise), so the creator can pick any preset A-N, ask for a
+   primary + secondary hybrid, or define a Custom engine.
+4. **Fill the selection record as pending.** The recommendation is not the creator's choice. `rejected and why` covers the shortlist
+   candidates you considered, plus any catalog engine the creator raised, not a second comparison of the whole catalog.
+
+Then let the creator pick one main engine and at most one secondary. The record stays `pending` until the creator explicitly confirms;
+while it is pending there is no pilot. The shortlist is a judgement about fit, not about demand: market demand stays `Unknown` without
+a source.
 
 | Option | Promise | AI-video fit (judgement) | Try to disprove first |
 | --- | --- | --- | --- |
@@ -186,13 +204,28 @@ most one secondary. "Not picked yet" means no pilot.
 | **C** Alpha-Werewolf Fated Mate | the bond says yes, she may say no | medium | does it work without effects? |
 | **D** Family Betrayal & Revenge | the family holds the proof, she takes it back piece by piece | medium | does anything change besides the will? |
 | **E** AI-Native Lean-Cast Thriller / Mystery | what you just saw cannot be true | high | does the puzzle cost someone something? |
+| **F** Rebirth / Time-Loop Second Chance | this time the lead knows who will betray them | high | does foreknowledge ever fail or cost something? |
+| **G** Secret Baby / Runaway Heiress Return | the one they drove out comes back with power and a child nobody knew about | medium | would anything happen if the lead simply told the truth? |
+| **H** Mafia / Forbidden Boss Protector | the most dangerous person in the room is the only shield | medium | can the lead refuse, leave or act without the protector? |
+| **I** Underdog / Pro Comeback | the written-off expert proves it under rules everyone can see | medium | can a viewer see the skill, or only hear it praised? |
+| **J** Gothic / Supernatural Horror & Curse | the house has rules, and breaking one has a price | high | are the rules fixed, or changed whenever a scare is needed? |
+| **K** Sci-Fi / Survival Game & Containment | the clock is running and the rules may be lying | high | does anyone care who survives once the spectacle is removed? |
+| **L** Fake-Dating / Enemies-to-Lovers Rom-Com | the pretence works too well | medium | is there a real loss if the pretence is exposed? |
+| **M** Courtroom / Whistleblower Expose | the receipt lands in public and the official story collapses | medium | can the proof be read without a page of text? |
+| **N** Period / Regency Power Intrigue | one seal, title or marriage changes who must bow | medium | is there a conflict without the costumes? |
+| **Custom** User-defined / Hybrid engine | the creator's own loop, stated in one sentence | judge per loop | does the loop still produce a new payoff by EP10? |
 
 ### Shared rhythm (defaults, all options)
 
-* **Wall, IAP only**: EP1-9 free, EP10 is the first paid episode. In GASP's sample the typical free count is 9 on ReelShort,
+* **Wall, IAP only** (illustrative default): EP1-9 free, EP10 is the first paid episode. In GASP's sample the typical free count is 9 on ReelShort,
   DramaBox and GoodShort and 8 on ShortMax ([source](https://gasptv.com/vertical-dramas/), B; it shows where walls are, not
   where they earn most). Other run lengths: see the paywall section of [develop.md](develop.md).
-* **After the wall**: the first paid episode answers the last free episode within its first **30 seconds**.
+* **Actual wall**: it follows the paywall plan and `wall_mode`; EP9/EP10 in the write-ups are only the IAP default. Hybrid: the
+  answer is due after the first ad **or** paid unlock, whichever comes first, and the two are tracked separately. IAA: no wall and no
+  wall marks.
+* **After the wall**: IAP: the first paid episode answers the last free episode within its first **30 seconds**. Hybrid: the
+  episode at the first gated unlock (ad or paid, whichever comes first) answers the preceding hook within its first **30 seconds**;
+  track ad and paid gates separately. IAA: no wall and no wall marks.
 * **Payoff**: something changes in every episode; one concrete promise is paid every 2-3 episodes; the lead has won something
   through their own action before the wall.
 * **A payoff counts** only with all four parts: injustice seen on screen, the lead acts, the situation changes for good, someone
@@ -275,12 +308,252 @@ most one secondary. "Not picked yet" means no pilot.
 * **AI-video production**: high. 2-3 faces, 1-2 rooms, objects with clear states. Do not tell it through screens of text: use a prop
   with a distinctive shape and a choice. Commercial demand is `Unknown`: neither chart above measures this category.
 
+### Option F: Rebirth / Time-Loop Second Chance
+
+* **Pattern**: the lead returns to a day before the betrayal knowing what happens next, and uses it to move first. Each change they
+  make alters what follows, so their knowledge goes stale and they must win without it. Fix in the bible what resets, what is
+  remembered and what it costs.
+* **3-second visual hook**: they stop a disaster before it starts. "Her fiance hands her champagne as a spilled drop burns a black
+  hole in the tablecloth. She pushes the glass back to the bridesmaid who filled it, who jerks away."
+* **Villain ladder**: L1 jealous friend controls the trap the lead remembers → L2 fiance controls the money they are about to sign
+  away → L3 relative controls the version of events the family believes → L4 a rival who also remembers controls what happens next.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: the lead moves first and the remembered trap closes on its author. Cut as someone repeats a line heard only in the lead's
+  first life and starts to burn the lead's only proof. EP10, by 0:30: the lead pulls the page out with the signature intact, and we
+  see that this person remembers too. Then: which memories are now useless?
+* **Payoff cadence**: every episode uses one memory to change a position; every 2-3 episodes one past injury is reversed and one new
+  consequence appears.
+* **AI-video production**: high. Repeat the same room, prop and framing, then change one thing. Avoid de-ageing and long montages:
+  mark the return with one fixed object, such as a clock or a dress, and add dates in post.
+  Cast/set budget (editable default): 5 recurring faces (lead and four ladder roles), at most 3 at once, 3 standing sets.
+* **Best-fit audience and platform**: viewers who want a lead who is ahead of the villain; vertical drama apps, with side-by-side
+  "first life / second life" clips for social ads (judgement; demand `Unknown`).
+* **Failure mode to avoid**: the lead is never wrong. Perfect foreknowledge removes suspense and turns every episode into the same
+  win.
+
+### Option G: Secret Baby / Runaway Heiress Return
+
+* **Pattern**: years after being driven out, the lead returns with a new status and a child they have kept private. They came for one
+  concrete goal, and each step toward it brings the other parent or the family closer to the truth. The child is a person to
+  protect, not a prize to reveal.
+* **3-second visual hook**: the past and the new status collide. "The man at the head of the boardroom table stands and gives up his
+  chair to her. He freezes: the small boy at her side holds the other half of the broken pendant around his neck."
+* **Villain ladder**: L1 new fiancee controls access to the father → L2 family matriarch controls the story of why the lead left →
+  L3 family lawyer controls the custody filing → L4 the relative who forged the reason for the break controls the only proof.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: the lead uses new authority to take the boardroom key from the person who expelled them. Cut as the father is breaking
+  the seal on the birth record. EP10, by 0:30: he reads it, tears up the family's custody filing and leaves the decision to the lead.
+  Then: does he ask to meet the child, or try to take over?
+* **Payoff cadence**: every episode moves status or a piece of the secret; every 2-3 episodes one lie about the past is corrected.
+  Near misses alone are not a payoff.
+* **AI-video production**: medium. Arrivals, doors, cars and keepsakes work. A consistent child face and family resemblance are hard:
+  keep the child's shots few and simple, and carry the link with a prop. Verify custody law where the story is set.
+  Cast/set budget (editable default): 7 recurring faces (lead, child, other parent and four ladder roles), at most 3 at once, 3 standing sets.
+* **Best-fit audience and platform**: romance and family-drama viewers who want a return and vindication; vertical drama apps and
+  short social clips of the reveal (judgement; demand `Unknown`).
+* **Failure mode to avoid**: a secret that survives only because nobody finishes a sentence. Give the lead a concrete, fair reason to
+  keep it, and let the reason change.
+
+### Option H: Mafia / Forbidden Boss Protector
+
+* **Pattern**: a threat forces the lead into an arranged alliance with a morally gray protector. Each protection has a price, and the
+  lead uses their own skill or information to win back room to choose. Both are adults, consent is explicit, and control is never
+  presented as proof of love.
+* **3-second visual hook**: danger and shelter in one frame. "A red dot settles on her wedding veil. The man she refused to marry
+  steps in front of it without looking at her."
+* **Villain ladder**: L1 debt collector controls the lead's family → L2 rival boss controls the streets and safe places → L3 the
+  protector's lieutenant controls the information reaching them both → L4 the head of the protector's own family controls whether
+  the alliance stands.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: the lead uses what they alone know to stop an ambush, then finds the protector's signed order from the night their family
+  fell. Cut as the lieutenant drives off with the only witness and the lead is lowering the gate. EP10, by 0:30: the gate stops the
+  car and the witness, now in the lead's hands, identifies who forced the order. Then: stay, leave or bargain?
+* **Payoff cadence**: every episode trades safety, information or freedom; every 2-3 episodes one threat is removed and its price
+  is shown.
+* **AI-video production**: medium. Cars, rings, doorways and a single watchful face hold up. Gunfights and brawls do not, and
+  platforms may restrict them: show the warning, the sound and the aftermath.
+  Cast/set budget (editable default): 6 recurring faces (lead, protector and four ladder roles), at most 2 at once, 3 standing sets.
+* **Best-fit audience and platform**: adult dark-romance viewers; vertical drama apps. Check ad policy before planning social clips
+  with weapons or threats (judgement; demand `Unknown`).
+* **Failure mode to avoid**: a lead who only waits to be rescued, or abuse played as romance. Keep a choice and a skill in their
+  hands.
+
+### Option I: Underdog / Pro Comeback
+
+* **Pattern**: a disgraced prodigy, doctor, chef or athlete climbs back through elimination rounds. Every round tests one visible
+  skill under a new constraint, while the lead collects proof of how they were brought down.
+* **3-second visual hook**: contempt answered by craft. "The head chef drops her knife roll in the bin. Cut to a cleanly boned fish
+  beside a butter knife, and the chef's smile stops."
+* **Villain ladder**: L1 senior rival controls the station or slot → L2 coach or manager controls who may compete → L3 sponsor
+  controls the money and the judges → L4 the old mentor controls the truth about the disgrace.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: the lead wins the round meant to eliminate them. Cut as a judge is striking their name over the old disgrace file and the
+  lead is matching the original sample tag against it. EP10, by 0:30: the tags do not match, the file's key entry is thrown out and
+  the lead's name goes back up. Then: compete on, or go after who swapped it?
+* **Payoff cadence**: every episode one task with a clear pass or fail; every 2-3 episodes a round is won or a part of the frame-up
+  is proven.
+* **AI-video production**: medium. Uniforms, tools, scoreboards and reaction faces work. Fine hand work and fast sport do not: show
+  the setup, the finished result and the expert who goes silent. Check medical and competition details.
+  Cast/set budget (editable default): 5 recurring faces (lead and four ladder roles), at most 3 at once, 3 standing sets.
+* **Best-fit audience and platform**: viewers who like competence and fair-play stakes, with or without romance; vertical drama apps
+  and "watch the expert's face" social clips (judgement; demand `Unknown`, although "underdog rise" is a heavily supplied label in
+  the GASP sample (B)).
+* **Failure mode to avoid**: skill that is only announced, or a ladder of identical contests. Each round must change the rule, the
+  stake or the ally.
+
+### Option J: Gothic / Supernatural Horror & Curse
+
+* **Pattern**: the lead enters a house, job or family bound by written rules or a cursed object. Testing each rule reveals who made it
+  and who pays for it. The rules are fixed in the bible and shown before they matter.
+* **3-second visual hook**: an ordinary object disobeys. "She turns the last mirror to the wall. Her reflection is still looking into
+  the room."
+* **Villain ladder**: L1 housekeeper controls which rules the lead is told → L2 heir controls the keys and the locked rooms → L3
+  family elder controls the record of who was offered before → L4 the one who made the bargain controls how it can end.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: the lead uses a rule against the curse and saves one named person. Cut as their own name starts to appear on the object
+  and they are opening the house ledger to match the handwriting. EP10, by 0:30: the writing matches the housekeeper's and the lead
+  takes the keys. Then: what must be given up to remove the name?
+* **Payoff cadence**: every episode confirms, breaks or explains one rule; every 2-3 episodes one person's fate or one piece of the
+  origin is settled.
+* **AI-video production**: high. Candlelight, mirrors, doors, one or two faces. Avoid complex creatures and gore: use a moved object,
+  a delayed reflection and sound.
+  Cast/set budget (editable default): 5 recurring faces (lead and four ladder roles), at most 2 at once, 3 standing sets in one house.
+* **Best-fit audience and platform**: horror and dark-mystery viewers; vertical drama apps and "rule number one" social clips. Check
+  platform limits on frightening imagery (judgement; demand `Unknown`).
+* **Failure mode to avoid**: scares with no rule and no cost. If anything can happen, nothing the lead does matters.
+
+### Option K: Sci-Fi / Survival Game & Containment
+
+* **Pattern**: a small group is locked inside a system with a countdown and stated rules. Each round the lead reads a rule more
+  closely than the others, and every exit found costs air, time, trust or a person.
+* **3-second visual hook**: the rule and the choice are both visible. "Red gas creeps across a sealed lab. The hatch stays up only
+  while someone stands on the lit floor plate. A limping man crawls toward it; she looks at the open way out, then steps back onto
+  the plate."
+* **Villain ladder**: L1 frightened player controls the supplies → L2 faction leader controls the vote → L3 planted insider controls
+  what players believe the rules are → L4 the operator controls the system and the reason for the game.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: the lead proves a posted rule false and wins back the group's air supply. Cut as they are dragging down the release lever
+  on the sealed door with the timer running. EP10, by 0:30: the door opens and the trapped player gets through alive; only then do we
+  see the timer restart on the far side. Then: who knew?
+* **Payoff cadence**: every episode one countdown resolves with a visible result; every 2-3 episodes one fact about the facility or a
+  player is proven.
+* **AI-video production**: high. One sealed set, lit panels, wristbands, stylised spectacle. Avoid crowds and complex stunts: keep
+  one to three faces per shot and add timers and labels in post.
+  Cast/set budget (editable default): 6 recurring faces, one for each of the six players, plus 1 for the operator if shown; at most
+  3 at once, 2 standing sets.
+* **Best-fit audience and platform**: puzzle and survival-game viewers; vertical drama apps and "what would you choose" social clips
+  (judgement; demand `Unknown`).
+* **Failure mode to avoid**: new rules invented to escape a corner, or players nobody knows. Give each person a want before they are
+  at risk.
+
+### Option L: Fake-Dating / Enemies-to-Lovers Rom-Com
+
+* **Pattern**: two adults who dislike each other fake a relationship for separate, concrete goals. Each public test forces them to
+  cover for one another and learn something that changes the fight. The tone is light, and there is still a real thing to lose.
+* **3-second visual hook**: the insult and the lie in one move. "She pours coffee on his contract. His grandmother walks in, and she
+  kisses his cheek."
+* **Villain ladder**: L1 ex controls the gossip → L2 office rival controls the promotion file → L3 relative controls the money and the
+  family approval → L4 the person who profits from the breakup controls proof that the romance was staged.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: one of them wins the other's job back by choosing them in public at a real cost. Cut as the ex is putting the signed
+  fake-dating terms on the screen and the other is walking to the projector with their own copy. EP10, by 0:30: they tear it up,
+  give up what the deal would have paid them, and the room sides with the couple. Then: is anything still fake?
+* **Payoff cadence**: every episode one test is passed or failed and trust visibly shifts; every 2-3 episodes one goal in the deal is
+  won or lost.
+* **AI-video production**: medium. Two faces, props and reaction shots make good clips. Kisses, dancing and comic timing are harder:
+  cut on the look before and the reaction after.
+  Cast/set budget (editable default): 6 recurring faces (the couple and four ladder roles), at most 3 at once, 3 standing sets.
+* **Best-fit audience and platform**: romance and comedy viewers; TikTok, Reels and Shorts clips that work as standalone jokes,
+  feeding a vertical drama app. Shareability is a design aim, not a measured result (judgement; demand `Unknown`).
+* **Failure mode to avoid**: bickering that repeats without changing anything, or cruelty that makes the couple unlikeable.
+
+### Option M: Courtroom / Whistleblower Expose
+
+* **Pattern**: an insider holds a receipt against an institution. Each time it is shown, the other side reframes it, and the lead
+  must secure the next piece: a witness, a record or a chain of custody. The win is public and checkable.
+* **3-second visual hook**: the official story breaks in the room. "The hearing screen shows the alarm with its red seal intact. The
+  night nurse sets the snapped half of that seal on the table below it, and the director's face drops."
+* **Villain ladder**: L1 supervisor controls the job and the logs → L2 company counsel controls what staff may say → L3 board or
+  agency official controls the inquiry → L4 the person who ordered the cover-up controls the original record.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: one sworn statement is disproved in public. Cut as counsel moves to strike the evidence over the lead's own signature and
+  the lead is laying the source page over the disputed one. EP10, by 0:30: the two signatures line up exactly, showing a copy, and
+  the evidence is admitted. Then: who had their signature?
+* **Payoff cadence**: every episode a piece of evidence is admitted, blocked or reversed; every 2-3 episodes one official answers for
+  one act.
+* **AI-video production**: medium. A witness stand, one object and reactions work. Documents, screens and large galleries do not: use
+  a physical receipt, short text added in post and tight frames. Verify court and whistleblower procedure for the region.
+  Cast/set budget (editable default): 5 recurring faces (lead and four ladder roles), at most 3 at once, 3 standing sets.
+* **Best-fit audience and platform**: justice and investigation viewers who accept more talk; vertical drama apps and "watch their
+  face change" social clips. Watch the word budget (judgement; demand `Unknown`).
+* **Failure mode to avoid**: speeches and document reading in place of action, or evidence nobody could lawfully obtain or use. Avoid
+  resemblance to real people or cases.
+
+### Option N: Period / Regency Power Intrigue
+
+* **Pattern**: in a court or great house, rank decides who may speak, marry or inherit. The lead, placed low, uses the rules of rank
+  to climb, and each rise makes them a target in the succession. Choose one period and fix its rules in the bible.
+* **3-second visual hook**: status reverses in costume. "The duchess orders the maid to kneel. The maid raises the late duke's signet,
+  and the duchess kneels first."
+* **Villain ladder**: L1 senior servant controls access → L2 household mistress controls marriage and allowance → L3 heir or uncle
+  controls the succession claim → L4 sovereign or council controls which document is law.
+* **Paywall rhythm** (illustrative IAP default: last free EP9, first paid EP10; follow the actual paywall plan):
+  EP9 pays: before witnesses the lead wins an order that bars the heir from using the family seal. Cut as a second claimant wearing
+  the matching ring is pressing it to the deed and the lead is setting their own ring's print beside it. EP10, by 0:30: the second
+  print fails to match and the council voids that signature. Then: who made the copy, and ally with the claimant or destroy them?
+* **Payoff cadence**: every episode changes a rank, a seat or an alliance; every 2-3 episodes one claim or old wrong is decided in
+  public.
+* **AI-video production**: medium. AI can build halls and costumes that would be costly to shoot, but dress, jewellery and hair drift
+  between shots: lock them word for word and keep two or three rooms. Avoid large balls and battles.
+  Cast/set budget (editable default): 6 recurring faces (lead, four ladder roles and the second claimant), at most 3 at once, 3 standing sets.
+* **Best-fit audience and platform**: historical-romance and palace-intrigue viewers; vertical drama apps and costume-reveal social
+  clips (judgement; demand `Unknown`).
+* **Failure mode to avoid**: titles and family trees the viewer cannot follow. Show rank through who sits, kneels or holds the object.
+
+### Option Custom: User-defined / Hybrid engine
+
+Use it when no preset fits, or when the creator wants a blend. **Define the loop in one sentence**: "[lead] repeatedly [does what]
+to win [what], and each win causes [what new cost]." A **hybrid** names one primary and at most one secondary (any of A-N, or a loop
+of the creator's own) and states which parts come from which. The primary supplies the pattern and payoff cadence unless the record
+says otherwise. The confirmed selection record carries the loop sentence (`custom_loop`) and the part-by-part blend
+(`hybrid_mapping`) into the pilot, and the pilot builds from them.
+
+* **Pattern**: the sentence above and the fixed rules; for a hybrid, mark each of `pattern | hook | ladder | wall | cadence | tone`
+  as primary or secondary.
+* **3-second visual hook**: one original frame that shows the loss and the leverage without dialogue. Example, K primary with L
+  secondary: "Two rivals wake handcuffed in a sealed room. The door bolt slides open only while they hold hands. One lets go, it
+  slams shut, and the other grabs the hand back."
+* **Villain ladder**: four layers, each named and controlling something different. The next appears before the current one falls.
+* **Paywall rhythm**: write the earned local win, the visible action still underway at the cut, and the concrete result of that action
+  within 30 seconds of the first unlock. EP9/EP10 (last free, first paid) are only the illustrative IAP default; follow the actual
+  paywall plan and `wall_mode`. Hybrid: the first ad **or** paid unlock, whichever comes first, with the two tracked separately. IAA:
+  no wall and no wall marks.
+* **Payoff cadence**: what changes every episode and what is paid every 2-3 episodes.
+* **AI-video production**: rate high, medium or low as a judgement; name the hardest shot and its safe substitute.
+  Cast/set budget (editable default): 5 recurring faces, at most 3 at once, 3 standing sets.
+* **Best-fit audience and platform**: who it is for and where it will be watched; demand is `Unknown` without a source.
+* **Failure mode to avoid**: two engines competing for every episode, or a loop that needs a new rule each time. Name the specific
+  way this one is likely to stall.
+
+**Check before the pilot**: the loop fits in one sentence; EP1, EP3 and the episodes on each side of the planned wall can each be
+described (EP9 and EP10 under the IAP default; IAA has no wall, so describe EP9 and EP10 as ordinary episodes); the loop can run at
+least three times with a different result; removing the secondary would visibly change the story (if not, drop it).
+
 ### Selection record
 
 ```
-chosen_option | secondary (or none) | rejected and why | evidence used | rights: cleared/OPEN | wall_mode: IAP/IAA/hybrid
+status: pending | confirmed
+recommendation (the agent's pick and reason; not a choice)
+chosen_option (A-N | Custom | pending) | secondary (A-N | Custom | none | pending) | shortlist | rejected and why | evidence used | rights: cleared/OPEN | wall_mode: IAP/IAA/hybrid/Unknown
+custom_loop (one sentence; only when chosen_option or secondary is Custom, else none) | hybrid_mapping (for a primary + secondary blend: which of pattern | hook | ladder | wall | cadence | tone comes from the primary and which from the secondary; else none)
 first_payoff_episode | hardest_shot | safe_substitute | chosen by, date
 ```
+
+`status` stays `pending`, and `chosen_option`, `secondary` and `chosen by` stay unfilled, until the creator explicitly confirms the
+primary engine, any secondary engine, and, when applicable, the `custom_loop` sentence and the `hybrid_mapping`. If the creator
+confirmed the engines but not the loop or mapping, keep `status` pending, propose it in that field and ask the creator to confirm
+it. A recommendation or a premise-card engine is not confirmation. The pilot starts only from a `confirmed` record and carries its
+`custom_loop` and `hybrid_mapping` unchanged.
 
 ---
 

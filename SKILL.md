@@ -1,6 +1,6 @@
 ---
 name: vfilm-drama-script
-description: Research, develop, write and storyboard vertical (9:16) AI short dramas for overseas English audiences, also in Chinese. Use for topic and trend scans with premise cards (scout), choosing between five hit-formula engines (options), a 3-episode pilot with validation gates (pilot), series bibles, 60-episode season maps and paywall plans (develop), 60-second episode scripts with a word budget and end hook (write), and timed shot tables with first-frame and video prompts for Veo, Seedance or Kling (storyboard). Includes a deterministic check of words, runtime, shots, lip-sync share and post-paywall payoff.
+description: Research, develop, write and storyboard vertical (9:16) AI short dramas for overseas English audiences, also in Chinese. Use for topic and trend scans with premise cards (scout), choosing among 14 story-engine presets A-N plus Custom/Hybrid, shortlisting the best 3-5 (options), a 3-episode pilot with validation gates (pilot), series bibles, 60-episode season maps and paywall plans (develop), 60-second episode scripts with a word budget and end hook (write), and timed shot tables with first-frame and video prompts for Veo, Seedance or Kling (storyboard). Includes a deterministic check of words, runtime, shots, lip-sync share and post-paywall payoff.
 license: MIT AND Apache-2.0
 ---
 
@@ -23,7 +23,7 @@ hit: the format rules prevent weak episodes, and the early gates remove weak pre
 | Stage | Mode | Input | Output | Reference |
 | --- | --- | --- | --- | --- |
 | 1 | `scout` | brief, region, platform | Topic Data Brief, paid-UA filter, Opportunity Score, 3-5 premise cards | [references/scout.md](references/scout.md#stage-1-scout) |
-| 2 | `options` | a premise card | one of five engines, A-E, and a selection record | [references/scout.md](references/scout.md#stage-2-options) |
+| 2 | `options` | a premise card | a 3-5 engine shortlist compared in detail, the full A-N + Custom catalog, and a selection record pending creator confirmation | [references/scout.md](references/scout.md#stage-2-options) |
 | 3 | `pilot` | premise + option | mini-bible, EP1-3, G0-G5 gates, silent blind-read, ad-hook test, greenlight record | [references/scout.md](references/scout.md#stage-3-pilot) |
 | 4 | `develop` | greenlit premise, episode count | brief, bible, villain ladder, information ledger, paywall plan, episode map | [references/develop.md](references/develop.md) |
 | 4 | `write` | the saved bible plus an episode number | one 60-second episode, spoken lines, dialogue pass log, review | [references/write.md](references/write.md) |
@@ -42,13 +42,23 @@ hit: the format rules prevent weak episodes, and the early gates remove weak pre
 
 Read only the reference for the current mode. **Stop and wait for the creator** after `scout` (choose a card), after `options` (choose an
 engine) and after `pilot` (greenlight). After a passed G3 the creator can
-approve a limited expansion (`GO TO G4`); a full season needs `GO SEASON`. If the creator insists on more, continue and record an override. The five engines:
+approve a limited expansion (`GO TO G4`); a full season needs `GO SEASON`. If the creator insists on more, continue and record an override. The fourteen presets, A-N, plus Custom/Hybrid:
 
 * **A** Hidden Identity / Secret Billionaire Payback
 * **B** Wronged Wife / Contract Marriage Turnaround
 * **C** Alpha-Werewolf Fated Mate
 * **D** Family Betrayal & Revenge
 * **E** AI-Native Lean-Cast Thriller / Mystery
+* **F** Rebirth / Time-Loop Second Chance
+* **G** Secret Baby / Runaway Heiress Return
+* **H** Mafia / Forbidden Boss Protector
+* **I** Underdog / Pro Comeback
+* **J** Gothic / Supernatural Horror & Curse
+* **K** Sci-Fi / Survival Game & Containment
+* **L** Fake-Dating / Enemies-to-Lovers Rom-Com
+* **M** Courtroom / Whistleblower Expose
+* **N** Period / Regency Power Intrigue
+* **Custom** User-defined / Hybrid engine
 
 ## Rules for every mode
 
