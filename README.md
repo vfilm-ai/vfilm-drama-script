@@ -4,7 +4,7 @@
 
 `vfilm-drama-script` is an open-source [Agent Skill](https://agentskills.io), maintained by [vfilm](https://vfilm.ai), for researching, developing, writing and storyboarding vertical (9:16) AI short dramas for overseas English audiences. It packages a complete short-drama production method as a standard `SKILL.md` that coding agents such as Claude Code, Cursor and Codex can load, so AI filmmakers, vertical short-drama writers and studios can take an idea from market scan to episode scripts and shot-level video prompts in one consistent pipeline: `scout` → `options` → `pilot` → `develop` → `write` → `storyboard` → `check`.
 
-`scout` turns trend data into a Topic Data Brief and 3-5 premise cards, `options` offers five story engines, and `pilot` tests three episodes before a full season. `develop` produces the series bible, 60-episode season maps and paywall plans. `write` produces 60-second episode scripts with a local payoff and an action end-hook. `storyboard` produces timed shot tables with character and location lock phrases, first-frame prompts and video prompts for Veo, Seedance and Kling. `check-episode.mjs` is a dependency-free Node script that checks spoken-word budgets, speech timing, shot length, speakers, lip-sync share and post-paywall payoff without a model. The skill supports bilingual English and Chinese workflows, budgeting 2.5 spoken words per second in English and about 4 characters per second in Chinese, with the same structure in both languages.
+`scout` turns trend data into a Topic Data Brief and 3-5 premise cards, `options` gives a 3-5 engine shortlist compared in detail, the full A-N + Custom catalog of story-engine presets, and a selection record pending creator confirmation, and `pilot` tests three episodes before a full season. `develop` produces the series bible, 60-episode season maps and paywall plans. `write` produces 60-second episode scripts with a local payoff and an action end-hook. `storyboard` produces timed shot tables with character and location lock phrases, first-frame prompts and video prompts for Veo, Seedance and Kling. `check-episode.mjs` is a dependency-free Node script that checks spoken-word budgets, speech timing, shot length, speakers, lip-sync share and post-paywall payoff without a model. The skill supports bilingual English and Chinese workflows, budgeting 2.5 spoken words per second in English and about 4 characters per second in Chinese, with the same structure in both languages.
 
 ## Pipeline
 
@@ -17,7 +17,7 @@
 | Stage | What you get | Reference |
 | --- | --- | --- |
 | 1 `scout` | Topic Data Brief, paid-acquisition filter, Opportunity Score, 3-5 premise cards | [scout.md](references/scout.md#stage-1-scout) |
-| 2 `options` | five engines to choose from: hidden identity, wronged wife, fated mate, family revenge, AI-native thriller | [scout.md](references/scout.md#stage-2-options) |
+| 2 `options` | a 3-5 engine shortlist compared in detail, the full A-N + Custom catalog, and a selection record pending creator confirmation. Story-engine presets: hidden identity, wronged wife, fated mate, family revenge, AI-native thriller, rebirth, secret baby, mafia protector, pro comeback, gothic curse, survival game, fake-dating rom-com, courtroom expose, period intrigue | [scout.md](references/scout.md#stage-2-options) |
 | 3 `pilot` | EP1-3, the G0-G5 gates, a silent blind-read, an ad-hook test plan, a greenlight record | [scout.md](references/scout.md#stage-3-pilot) |
 | 4 `develop` | series bible, control-based villain ladder, information ledger, paywall plan, episode map | [develop.md](references/develop.md) |
 | 4 `write` | one 60-second episode on an eight-step causal chain, spoken lines, dialogue pass log, review | [write.md](references/write.md) |
@@ -51,7 +51,7 @@ Use `~/.claude/skills/vfilm-drama-script` to install it for every Claude Code pr
 Then ask your agent, for example:
 
 * "Use vfilm-drama-script to scout vertical drama topics for the US and give me premise cards."
-* "Show me the five options for this premise: ..."
+* "Shortlist the best engine options for this premise: ..."
 * "Write the 3-episode pilot, then run the check."
 * "Storyboard episode 10."
 
